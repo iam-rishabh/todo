@@ -1,0 +1,3 @@
+/home/rishab-das/fedora/backup1/Programs/development/todo/build/CMakeFiles/TodoApp.dir
+/home/rishab-das/fedora/backup1/Programs/development/todo/build/CMakeFiles/edit_cache.dir
+/home/rishab-das/fedora/backup1/Programs/development/todo/build/CMakeFiles/rebuild_cache.dir

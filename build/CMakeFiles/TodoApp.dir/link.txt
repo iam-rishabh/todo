@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/TodoApp.dir/source/main.cpp.o CMakeFiles/TodoApp.dir/source/func.cpp.o -o TodoApp 
